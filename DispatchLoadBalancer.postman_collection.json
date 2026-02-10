@@ -1,0 +1,81 @@
+{
+  "info": {
+    "name": "Dispatch Load Balancer",
+    "_postman_id": "dispatch-load-balancer-v1",
+    "description": "Postman collection for the Dispatch Load Balancer Spring Boot API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Submit Delivery Orders (30 sample orders)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": { "raw": "{{baseUrl}}/api/dispatch/orders", "host": ["{{baseUrl}}"], "path": ["api", "dispatch", "orders"] },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"orders\": [\n    {\"orderId\":\"ORD001\",\"latitude\":28.6139,\"longitude\":77.2090,\"address\":\"Connaught Place, Delhi, India\",\"packageWeight\":15,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD002\",\"latitude\":28.6139,\"longitude\":77.2090,\"address\":\"Connaught Place, Delhi, India\",\"packageWeight\":10,\"priority\":\"MEDIUM\"},\n    {\"orderId\":\"ORD003\",\"latitude\":28.7041,\"longitude\":77.1025,\"address\":\"Karol Bagh, Delhi, India\",\"packageWeight\":20,\"priority\":\"LOW\"},\n    {\"orderId\":\"ORD004\",\"latitude\":28.5355,\"longitude\":77.3910,\"address\":\"Sector 18, Noida, Uttar Pradesh, India\",\"packageWeight\":25,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD005\",\"latitude\":28.4595,\"longitude\":77.0266,\"address\":\"Cyber Hub, Gurgaon, Haryana, India\",\"packageWeight\":30,\"priority\":\"MEDIUM\"},\n    {\"orderId\":\"ORD006\",\"latitude\":28.6139,\"longitude\":77.2090,\"address\":\"Connaught Place, Delhi, India\",\"packageWeight\":40,\"priority\":\"LOW\"},\n    {\"orderId\":\"ORD007\",\"latitude\":28.7041,\"longitude\":77.1025,\"address\":\"Karol Bagh, Delhi, India\",\"packageWeight\":20,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD008\",\"latitude\":28.5355,\"longitude\":77.3910,\"address\":\"Sector 18, Noida, Uttar Pradesh, India\",\"packageWeight\":25,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD009\",\"latitude\":28.4595,\"longitude\":77.0266,\"address\":\"Cyber Hub, Gurgaon, Haryana, India\",\"packageWeight\":15,\"priority\":\"MEDIUM\"},\n    {\"orderId\":\"ORD010\",\"latitude\":28.6139,\"longitude\":77.2090,\"address\":\"Connaught Place, Delhi, India\",\"packageWeight\":30,\"priority\":\"LOW\"},\n    {\"orderId\":\"ORD011\",\"latitude\":28.7041,\"longitude\":77.1025,\"address\":\"Karol Bagh, Delhi, India\",\"packageWeight\":20,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD012\",\"latitude\":28.5355,\"longitude\":77.3910,\"address\":\"Sector 18, Noida, Uttar Pradesh, India\",\"packageWeight\":10,\"priority\":\"MEDIUM\"},\n    {\"orderId\":\"ORD013\",\"latitude\":28.4595,\"longitude\":77.0266,\"address\":\"Cyber Hub, Gurgaon, Haryana, India\",\"packageWeight\":25,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD014\",\"latitude\":28.6139,\"longitude\":77.2090,\"address\":\"Connaught Place, Delhi, India\",\"packageWeight\":15,\"priority\":\"LOW\"},\n    {\"orderId\":\"ORD015\",\"latitude\":28.7041,\"longitude\":77.1025,\"address\":\"Karol Bagh, Delhi, India\",\"packageWeight\":20,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD016\",\"latitude\":28.5355,\"longitude\":77.3910,\"address\":\"Sector 18, Noida, Uttar Pradesh, India\",\"packageWeight\":30,\"priority\":\"LOW\"},\n    {\"orderId\":\"ORD017\",\"latitude\":28.4595,\"longitude\":77.0266,\"address\":\"Cyber Hub, Gurgaon, Haryana, India\",\"packageWeight\":15,\"priority\":\"MEDIUM\"},\n    {\"orderId\":\"ORD018\",\"latitude\":28.6139,\"longitude\":77.2090,\"address\":\"Connaught Place, Delhi, India\",\"packageWeight\":10,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD019\",\"latitude\":28.7041,\"longitude\":77.1025,\"address\":\"Karol Bagh, Delhi, India\",\"packageWeight\":20,\"priority\":\"LOW\"},\n    {\"orderId\":\"ORD020\",\"latitude\":28.5355,\"longitude\":77.3910,\"address\":\"Sector 18, Noida, Uttar Pradesh, India\",\"packageWeight\":30,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD021\",\"latitude\":28.6139,\"longitude\":77.2090,\"address\":\"Connaught Place, Delhi, India\",\"packageWeight\":25,\"priority\":\"MEDIUM\"},\n    {\"orderId\":\"ORD022\",\"latitude\":28.7041,\"longitude\":77.1025,\"address\":\"Karol Bagh, Delhi, India\",\"packageWeight\":20,\"priority\":\"LOW\"},\n    {\"orderId\":\"ORD023\",\"latitude\":28.5355,\"longitude\":77.3910,\"address\":\"Sector 18, Noida, Uttar Pradesh, India\",\"packageWeight\":30,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD024\",\"latitude\":28.4595,\"longitude\":77.0266,\"address\":\"Cyber Hub, Gurgaon, Haryana, India\",\"packageWeight\":15,\"priority\":\"LOW\"},\n    {\"orderId\":\"ORD025\",\"latitude\":28.6139,\"longitude\":77.2090,\"address\":\"Connaught Place, Delhi, India\",\"packageWeight\":20,\"priority\":\"MEDIUM\"},\n    {\"orderId\":\"ORD026\",\"latitude\":28.7041,\"longitude\":77.1025,\"address\":\"Karol Bagh, Delhi, India\",\"packageWeight\":25,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD027\",\"latitude\":28.5355,\"longitude\":77.3910,\"address\":\"Sector 18, Noida, Uttar Pradesh, India\",\"packageWeight\":20,\"priority\":\"MEDIUM\"},\n    {\"orderId\":\"ORD028\",\"latitude\":28.4595,\"longitude\":77.0266,\"address\":\"Cyber Hub, Gurgaon, Haryana, India\",\"packageWeight\":15,\"priority\":\"LOW\"},\n    {\"orderId\":\"ORD029\",\"latitude\":28.6139,\"longitude\":77.2090,\"address\":\"Connaught Place, Delhi, India\",\"packageWeight\":30,\"priority\":\"HIGH\"},\n    {\"orderId\":\"ORD030\",\"latitude\":28.7041,\"longitude\":77.1025,\"address\":\"Karol Bagh, Delhi, India\",\"packageWeight\":20,\"priority\":\"LOW\"}\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "2. Submit Fleet Vehicles (5 vehicles)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": { "raw": "{{baseUrl}}/api/dispatch/vehicles", "host": ["{{baseUrl}}"], "path": ["api", "dispatch", "vehicles"] },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"vehicles\": [\n    {\"vehicleId\":\"VEH001\",\"capacity\":100,\"currentLatitude\":28.7041,\"currentLongitude\":77.1025,\"currentAddress\":\"Karol Bagh, Delhi, India\"},\n    {\"vehicleId\":\"VEH002\",\"capacity\":80,\"currentLatitude\":28.5355,\"currentLongitude\":77.3910,\"currentAddress\":\"Sector 18, Noida, Uttar Pradesh, India\"},\n    {\"vehicleId\":\"VEH003\",\"capacity\":120,\"currentLatitude\":28.4595,\"currentLongitude\":77.0266,\"currentAddress\":\"Cyber Hub, Gurgaon, Haryana, India\"},\n    {\"vehicleId\":\"VEH004\",\"capacity\":90,\"currentLatitude\":28.6139,\"currentLongitude\":77.2090,\"currentAddress\":\"Connaught Place, Delhi, India\"},\n    {\"vehicleId\":\"VEH005\",\"capacity\":110,\"currentLatitude\":28.7041,\"currentLongitude\":77.1025,\"currentAddress\":\"Karol Bagh, Delhi, India\"}\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "3. Get Optimized Dispatch Plan",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/dispatch/plan", "host": ["{{baseUrl}}"], "path": ["api", "dispatch", "plan"] }
+      }
+    },
+    {
+      "name": "4. [Error Case] Submit orders with invalid priority",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": { "raw": "{{baseUrl}}/api/dispatch/orders", "host": ["{{baseUrl}}"], "path": ["api", "dispatch", "orders"] },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"orders\": [\n    {\"orderId\":\"ORD_BAD\",\"latitude\":28.6139,\"longitude\":77.2090,\"address\":\"Test\",\"packageWeight\":10,\"priority\":\"URGENT\"}\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "5. [Error Case] Submit orders with missing fields",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": { "raw": "{{baseUrl}}/api/dispatch/orders", "host": ["{{baseUrl}}"], "path": ["api", "dispatch", "orders"] },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"orders\": [\n    {\"latitude\":28.6139,\"longitude\":77.2090,\"packageWeight\":-5}\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "6. [Error Case] GET plan before submitting data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/api/dispatch/plan", "host": ["{{baseUrl}}"], "path": ["api", "dispatch", "plan"] }
+      }
+    }
+  ]
+}
